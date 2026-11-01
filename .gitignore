@@ -1,0 +1,33 @@
+# Local Python and editor files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Source data, Spark copies of the data, and the local archive
+/RoadAccidentML/Crash_Reporting_-_Drivers_Data_*.csv
+/RoadAccidentML/data/
+/RoadAccidentML/outputs/cleaned_accidents/
+/RoadAccidentML/outputs_baseline/cleaned_accidents/
+/RoadAccidentML.zip
+
+# Course reports and local exports
+/INT315_Road_Accident_Report_*.docx
+/INT315_Road_Accident_Report_*.pdf
+/paper/
+/RoadAccidentML/report/
+/RoadAccidentML/generate_course_report.py
+/RoadAccidentML/generate_terminal_screenshots.py
+/RoadAccidentML/visualizations/
+/RoadAccidentML/visualizations_baseline/
+
+# Spark output markers and incomplete model folder
+*.crc
+_SUCCESS
+/RoadAccidentML/models/Gradient-Boosted_Trees/
