@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1794883525325,"sparkVersion":"4.2.0","uid":"OneHotEncoder_1af2df005345","paramMap":{"handleInvalid":"keep","inputCol":"Driver_Distracted_By_idx","outputCol":"Driver_Distracted_By_vec"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_1af2df005345__output"}}

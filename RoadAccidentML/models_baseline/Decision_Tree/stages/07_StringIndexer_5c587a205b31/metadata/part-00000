@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1792838913248,"sparkVersion":"3.5.9","uid":"StringIndexer_5c587a205b31","paramMap":{"inputCol":"Speed Limit","outputCol":"Speed_Limit_idx","handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_5c587a205b31__output","handleInvalid":"error","stringOrderType":"frequencyDesc"}}

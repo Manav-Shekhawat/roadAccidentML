@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1794883524470,"sparkVersion":"4.2.0","uid":"OneHotEncoder_8cf6715a7a8e","paramMap":{"handleInvalid":"keep","inputCol":"Light_idx","outputCol":"Light_vec"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_8cf6715a7a8e__output"}}

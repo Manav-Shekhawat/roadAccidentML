@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1792838915027,"sparkVersion":"3.5.9","uid":"OneHotEncoder_856416f149ff","paramMap":{"handleInvalid":"keep","inputCol":"Traffic_Control_idx","outputCol":"Traffic_Control_vec"},"defaultParamMap":{"handleInvalid":"error","dropLast":true,"outputCol":"OneHotEncoder_856416f149ff__output"}}

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1794883522955,"sparkVersion":"4.2.0","uid":"StringIndexer_7388d1fc557e","paramMap":{"handleInvalid":"keep","inputCol":"Vehicle Body Type","outputCol":"Vehicle_Body_Type_idx"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_7388d1fc557e__output","stringOrderType":"frequencyDesc"}}

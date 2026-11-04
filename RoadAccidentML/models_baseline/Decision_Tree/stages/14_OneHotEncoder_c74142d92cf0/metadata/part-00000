@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1792838914476,"sparkVersion":"3.5.9","uid":"OneHotEncoder_c74142d92cf0","paramMap":{"handleInvalid":"keep","inputCol":"Weather_idx","outputCol":"Weather_vec"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_c74142d92cf0__output"}}
