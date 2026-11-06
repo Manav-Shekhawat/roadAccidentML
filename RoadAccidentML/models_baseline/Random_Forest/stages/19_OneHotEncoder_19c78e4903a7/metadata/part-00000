@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1792839024818,"sparkVersion":"3.5.9","uid":"OneHotEncoder_19c78e4903a7","paramMap":{"inputCol":"Vehicle_Body_Type_idx","outputCol":"Vehicle_Body_Type_vec","handleInvalid":"keep"},"defaultParamMap":{"dropLast":true,"outputCol":"OneHotEncoder_19c78e4903a7__output","handleInvalid":"error"}}

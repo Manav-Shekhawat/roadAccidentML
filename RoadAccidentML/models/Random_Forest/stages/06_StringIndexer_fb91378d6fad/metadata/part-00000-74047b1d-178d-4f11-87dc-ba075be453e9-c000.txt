@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1794883540491,"sparkVersion":"4.2.0","uid":"StringIndexer_fb91378d6fad","paramMap":{"handleInvalid":"keep","inputCol":"Traffic Control","outputCol":"Traffic_Control_idx"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_fb91378d6fad__output","stringOrderType":"frequencyDesc"}}
