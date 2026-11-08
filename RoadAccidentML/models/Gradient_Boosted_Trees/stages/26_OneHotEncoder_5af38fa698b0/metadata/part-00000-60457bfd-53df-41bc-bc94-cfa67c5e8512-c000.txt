@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1794883600186,"sparkVersion":"4.2.0","uid":"OneHotEncoder_5af38fa698b0","paramMap":{"handleInvalid":"keep","inputCol":"Crash_Hour_idx","outputCol":"Crash_Hour_vec"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_5af38fa698b0__output"}}

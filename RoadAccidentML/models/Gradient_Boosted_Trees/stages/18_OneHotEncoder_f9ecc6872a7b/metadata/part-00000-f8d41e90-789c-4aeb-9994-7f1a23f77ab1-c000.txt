@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1794883598932,"sparkVersion":"4.2.0","uid":"OneHotEncoder_f9ecc6872a7b","paramMap":{"handleInvalid":"keep","inputCol":"Surface_Condition_idx","outputCol":"Surface_Condition_vec"},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_f9ecc6872a7b__output"}}
